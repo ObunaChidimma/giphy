@@ -1,3 +1,4 @@
+export const GIPHY_API_KEY = "rOegLYd9fCIJlQ8EVbFtKMoZ9VejlXqn";
 import "./css/style.css";
 import { searchGifs, getTrending, getRandom, uploadGif } from "./giphy.js";
 // import { GIPHY_API_KEY } from "./config.js";

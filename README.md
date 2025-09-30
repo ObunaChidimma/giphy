@@ -48,7 +48,7 @@ A simple web app to search, view trending, get random, and upload GIFs using the
 
 Clone this repo:
 
-git clone https://github.com/your-username/giphy-app.git
+git clone https://github.com/your-ObunaChidimma/giphy.git
 cd giphy-app
 
 
@@ -67,7 +67,7 @@ Start the development server:
 npm start
 
 
-Open http://localhost:3000 (or the port shown) in your browser.
+Open http://localhost:8080 (or the port shown) in your browser.
 
 ### 📌 Example API Endpoints Used
 - Search: https://api.giphy.com/v1/gifs/search

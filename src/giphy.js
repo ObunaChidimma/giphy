@@ -1,4 +1,4 @@
-import { GIPHY_API_KEY } from "./config.js";
+import { GIPHY_API_KEY } from "./main.js";
 
 const BASE_URL = "https://api.giphy.com/v1/gifs";
 const UPLOAD_URL = "https://upload.giphy.com/v1/gifs";
